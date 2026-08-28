@@ -1,0 +1,282 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #0d0d0d, #1a1025);
+    color: white;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    padding-top: 50px;
+}
+
+/* MENU */
+.menu {
+    background-color: #18101f;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nome-loja {
+    font-weight: bold;
+    color: #8a2be2 !important;
+    letter-spacing: 1.5px;
+    text-shadow: 0 0 2px #9d4edd;
+}
+
+.navegador {
+    display: flex;
+    gap: 18px;
+}
+
+.navegador a {
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.navegador a:hover {
+    color: #9d4edd;
+}
+
+/* LOGIN */
+.area-login {
+    min-height: calc(100vh - 50px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+.container-login {
+    width: 900px;
+    display: flex;
+    background-color: #18101f;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* LADO ESQUERDO */
+.lado-login {
+    width: 50%;
+    padding: 50px 40px;
+    background-color: #130d19;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.texto-destaque {
+    color: #9d4edd;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.lado-login h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.lado-login p {
+    color: #aaa;
+    line-height: 1.5;
+}
+
+.linha-decorativa {
+    width: 60px;
+    height: 3px;
+    background-color: #7b2cff;
+    margin: 20px 0;
+}
+
+.texto-menor {
+    font-size: 14px;
+}
+
+
+/* FORMULÁRIO */
+.caixa-login {
+    width: 50%;
+    padding: 50px 40px;
+}
+
+.caixa-login h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.subtitulo-login {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+/* CAMPOS */
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+.campo-input {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.campo-input input {
+    width: 100%;
+    height: 45px;
+    background-color: #0f0b13;
+    border: 1px solid #3b2a47;
+    border-radius: 5px;
+    color: white;
+    padding: 0 42px;
+    outline: none;
+}
+
+.campo-input input:focus {
+    border-color: #7b2cff;
+}
+
+.campo-input input::placeholder {
+    color: #777;
+}
+
+/* ÍCONES */
+.campo-input > i:first-child {
+    position: absolute;
+    left: 14px;
+    color: #8a2be2;
+}
+
+.olho-senha {
+    position: absolute;
+    right: 14px;
+    color: #aaa;
+    cursor: pointer;
+}
+
+.olho-senha:hover {
+    color: white;
+}
+
+/* LEMBRAR E ESQUECI A SENHA */
+.opcoes-login {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+    font-size: 13px;
+}
+
+.lembrar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #aaa;
+}
+
+.lembrar input {
+    accent-color: #7b2cff;
+}
+
+.opcoes-login a {
+    color: #9d4edd;
+    text-decoration: none;
+}
+
+.opcoes-login a:hover {
+    text-decoration: underline;
+}
+
+/* BOTÃO */
+.botao-login {
+    width: 100%;
+    height: 45px;
+    border: none;
+    border-radius: 5px;
+    background-color: #7b2cff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-login:hover {
+    background-color: #5f1fc7;
+}
+
+/* MENSAGEM */
+#mensagem-login {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* CADASTRO */
+.cadastro {
+    text-align: center;
+    color: #aaa;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.cadastro a {
+    color: #9d4edd;
+    text-decoration: none;
+}
+
+.cadastro a:hover {
+    text-decoration: underline;
+}
+
+/* RODAPÉ */
+.rodape {
+    background-color: #18101f;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+.rodape p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    .container-login {
+        width: 500px;
+        flex-direction: column;
+    }
+
+    .lado-login {
+        width: 100%;
+        padding: 35px 30px;
+    }
+
+    .lado-login h1 {
+        font-size: 28px;
+    }
+
+    .caixa-login {
+        width: 100%;
+        padding: 35px 30px;
+    }
+
+    .navegador {
+        gap: 10px;
+        font-size: 13px;
+    }
+}
